@@ -1,9 +1,10 @@
-# Microsoft Azure Consultant
+# Microsoft Azure consultant
 
-I am a consultant who specializes in Microsoft cloud technologies, including Azure and and Microsoft 365. I enjoy diving into many areas of computing, including programming languages, operating systems, cybersecurity, and AI.
+I specialize in Microsoft cloud technologies, including Azure and Microsoft 365. I also enjoy exploring programming languages, operating systems, cybersecurity, and AI.
 
-Here are some things worth checking out in my GitHub profile:
+Explore some of my GitHub projects:
 
-- 📚 [LearningAzure](https://github.com/Greg-T8/LearningAzure) - Systematic study strategy for Microsoft certs.
-- ⚙️ [Profiles](https://github.com/Greg-T8/Profiles) - Personal profile configurations, including PowerShell and Neovim.
-- ⌨️ [Kinesis-Adv360-Pro](https://github.com/Greg-T8/Kinesis-Adv360Pro-ZMK) - Custom keybind layout for the Kinesis Advantage 360 Pro ergonomic mechanical keyboard.
+- [Agent-Toolkit](https://github.com/Greg-T8/Agent-Toolkit) - Skills and tools for AI-assisted workflows.
+- [LearningAzure](https://github.com/Greg-T8/LearningAzure) - A systematic study strategy for Microsoft certifications.
+- [Profiles](https://github.com/Greg-T8/Profiles) - Personal profile configurations, including PowerShell and Neovim.
+- [Kinesis Advantage 360 Pro keymap](https://github.com/Greg-T8/KinesisAdv360Pro-ZMK) - A custom keymap for the Kinesis Advantage 360 Pro ergonomic mechanical keyboard.
